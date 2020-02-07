@@ -1,46 +1,32 @@
 ### Advantages of Jest snapshot tests
 
-* Jest snapshot tests can be written faster than traditional ones
+/***
+| __Jest__    | __WDIO__ | 
+|-------------|------------|
+| Headless    | Team already knows it     |
+| Fast           | Errors easy to find |
+| More community | Based on Selenium  |
+| Easy Test Setup | Easy Test Setup|
+| Open source     | Open source|
+| Run parallel tests | Run parallel tests |
+| Works on Page object  | Works on Page object |
+| Snapshot tests  | Snapshot screen |
+| On trend         |  |
+| Focus on chromium  |  |
 
-* Jest Snapshot tests check if your component behaves correctly
+***/
 
-* Jest snapshot allows conditional rendering tests
+Disadvantages
 
-* Mock by default makes testing much simpler
+/***
 
-* Parallel test running
+| __Jest__    | __WDIO__ | 
+|-------------|------------|
+| Install more plugins for running in others browsers | Drag and drop     |
+| Errors in tests not very clear || 
+| More community | Irregular work of explicit wait |
 
-* Open source
-
-* Bundled with JSDOM to enable DOM testing
-
-* Promise support
-
-* Testing React Native Apps
-
-* It works out of the box with minimal setup or configuration.
-
-* Simplified API
-
-### Disadvantages of Jest snapshot tests
-* There are some problems with larger snapshots
-
-### Advantages of WebDriverIO
-* Extendable
-
-* Support for the WebDriver specification as well as to Appium
-
-* Easy Test Setup
-
-* Various integrations to vendors like Sauce Labs
-
-* Open source
-
-### Disadvantages of WebDriverIO
-* Drag and drop
-
-* Editing a text box
-
+***/
 https://gziolo.pl/2017/06/17/picking-jest-over-mocha/
 https://stackshare.io/webdriverio
 https://stackshare.io/jest
