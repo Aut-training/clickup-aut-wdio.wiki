@@ -21,7 +21,7 @@ Fast and Safe: By ensuring your tests have unique global state, Jest can reliabl
 
 Code Coverage: Generate code coverage by adding the flag --coverage. No additional setup needed. Jest can collect code coverage information from entire projects, including untested files.
 
-DOCS AND TALKS: the Jest core team and contributors regularly speak about Jest and Delightful JavaScript Testing. Check out our talk about Building High-Quality JavaScript Tools at jsconf.eu 2017 and our talk about Jest as a Platform at ReactiveConf 2017.
+DOCS AND TALKS: the Jest core team and contributors regularly speak about Jest and Delightful JavaScript Testing.
 
 ### 3. Install
 1. npm install -D jest
@@ -34,6 +34,9 @@ DOCS AND TALKS: the Jest core team and contributors regularly speak about Jest a
 
 ### 4. Execute
 npm run test
+
+For more information, check Advantages and Disadvantages of Jest and WDIO:
+https://github.com/Aut-training/clickup-aut-wdio/wiki/Pros-and-Cons:-Jest-and-WebDriverIO
 ### 5. Links
 `https://jestjs.io/docs/en/snapshot-testing.html`
 `https://www.valentinog.com/blog/jest/`
