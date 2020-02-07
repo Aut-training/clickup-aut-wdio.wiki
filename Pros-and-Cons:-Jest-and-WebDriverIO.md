@@ -1,4 +1,4 @@
-### Advantages of Jest snapshot tests
+### Advantages
 
 | __Jest__    | __WDIO__ | 
 |-------------|------------|
@@ -20,6 +20,9 @@
 | Install more plugins for running in others browsers | Drag and drop items |
 | Errors in tests not very clear                      |Irregular work of explicit wait| 
 
+### Links
 https://gziolo.pl/2017/06/17/picking-jest-over-mocha/
+
 https://stackshare.io/webdriverio
+
 https://stackshare.io/jest
