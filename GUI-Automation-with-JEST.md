@@ -35,8 +35,9 @@ DOCS AND TALKS: the Jest core team and contributors regularly speak about Jest a
 ### 4. Execute
 npm run test
 
-For more information, check Advantages and Disadvantages of Jest and WDIO:
-https://github.com/Aut-training/clickup-aut-wdio/wiki/Pros-and-Cons:-Jest-and-WebDriverIO
 ### 5. Links
 `https://jestjs.io/docs/en/snapshot-testing.html`
 `https://www.valentinog.com/blog/jest/`
+
+For more information, check Advantages and Disadvantages of Jest and WDIO:
+https://github.com/Aut-training/clickup-aut-wdio/wiki/Pros-and-Cons:-Jest-and-WebDriverIO
