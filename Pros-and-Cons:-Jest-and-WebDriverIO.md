@@ -12,6 +12,9 @@
 | Snapshot tests       | Snapshot screen |
 | On trend             |  |
 | Focus on chromium    |  |
+| No necessary Headless for Drag and Drop    |  |
+| Easy form for keyboard    |  |
+| Test work 95% of the cases    |  |
 
 ### Disadvantages
 
