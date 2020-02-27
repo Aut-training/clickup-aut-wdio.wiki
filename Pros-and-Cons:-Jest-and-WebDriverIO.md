@@ -1,28 +1,25 @@
-### Advantages
+### Advantages for Jest
 
 | __Jest__    | __WDIO__ | 
 |-------------|------------|
-| Headless             | Team already knows it |
-| Fast                 | Errors easy to find |
-| More community       | Based on Selenium  |
-| Easy Test Setup      | Easy Test Setup|
-| Open source          | Open source|
-| Run parallel tests   | Run parallel tests |
-| Works on Page object | Works on Page object |
-| Snapshot tests       | Snapshot screen |
-| On trend             |  |
-| Focus on chromium    |  |
-| No necessary Headless for Drag and Drop    |  |
-| Easy form for keyboard    |  |
-| Test work 95% of the cases    |  |
+| Slow mode for Headless             | Not available Slow mode for Headless|
+| Faster                 | Fast |
+| More community / More results of searches       | Less community / Less results of searches  |
+| On trend / More popularity            | Less popularity |
+| Focus on chromium    | -- |
+| No necessary Headless for Drag and Drop    | Not available for drag and drop |
+| Easy form to implement keyboard press    | Use ascii code for keyboard press  |
+| Implementation of steps more simple | Steps longer for implementing |
+| -- |Not fully compatible with Cucumber Js|
 
-### Disadvantages
+
+### Advantages for WDIO
 
 | __Jest__    | __WDIO__ | 
 |-------------|------------|
-| Install more plugins for running in others browsers | Drag and drop items |
-| Errors in tests not very clear                      |Irregular work of explicit wait| 
-| |Not fully compatible with Cucumber Js|
+| Time for learning the tool | Team already knows it |
+| -- | Based on Selenium| 
+
 
 ### Links
 https://gziolo.pl/2017/06/17/picking-jest-over-mocha/
