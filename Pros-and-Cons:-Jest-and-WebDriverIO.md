@@ -9,7 +9,6 @@
 | Focus on chromium    | -- |
 | No necessary Headless for Drag and Drop    | Not available for drag and drop |
 | Easy form to implement keyboard press    | Use ascii code for keyboard press  |
-| Implementation of steps more simple | Steps longer for implementing |
 | -- |Not fully compatible with Cucumber Js|
 
 
