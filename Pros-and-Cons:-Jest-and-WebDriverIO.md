@@ -1,14 +1,14 @@
 ### Advantages for Jest
 
-|| __Jest__    | __WDIO__ | 
+|| __Jest(Puppeteer)__     | __WDIO(Selenium)__ | 
 |---|-------------|------------|
 |Slow Motion| Yes             | ?|
 |Headless| Yes             | ?|
 |Performance| Faster                 | Fast |
 |Support/Community| Yes (higher)       | Yes  |
-|Chrome| Yes(Puppeteer )| Yes (Selenium) |
-|Firefox| ?| Yes (Selenium) |
-|Edge| ?| Yes (Selenium) |
+|Chrome| Yes| Yes |
+|Firefox| ?| Yes |
+|Edge| ?| Yes  |
 |Drag/Drop Issue|No (Chrome) | yes |
 || -- |Issues with Cucumber Js|
 || -- |Issues with Debugging|
