@@ -17,7 +17,8 @@
 |Reporting|Yes|Yes|
 
 ### Issues identified when comparing the different tools
-* Drag Drop
+* Drag/Drop
+** a
 * Cucumber
 * Debugging
 
