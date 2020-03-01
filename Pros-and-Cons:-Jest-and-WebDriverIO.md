@@ -10,10 +10,10 @@
 |Firefox| ?| Yes |
 |Edge| ?| Yes  |
 |Drag/Drop Issue|No (Chrome) | yes |
-|| -- |Issues with Cucumber Js|
-|| -- |Issues with Debugging|
-
-
+|Cucumber| ? |Yes*|
+|Debugging| ? |Yes*|
+|CI| Yes | Yes|
+|Reporting|Yes|Yes|
 ### Advantages for WDIO
 
 | __Jest__    | __WDIO__ | 
