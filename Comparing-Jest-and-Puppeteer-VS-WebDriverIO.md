@@ -8,7 +8,7 @@
 |Performance| Faster                 | Fast |
 |Support/Community| Yes (higher)       | Yes  |
 |Chrome| Yes| Yes |
-|Firefox| ?| Yes |
+|Firefox| Yes(Prototype)| Yes |
 |Edge| ?| Yes  |
 |InternetExplorer|?|Yes|
 |Drag/Drop Issue|No (Chrome) | yes |
