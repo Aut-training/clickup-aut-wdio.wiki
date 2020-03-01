@@ -7,7 +7,7 @@
 |Headless| Yes             | ?|
 |Performance| Faster                 | Fast |
 |Support/Community| Yes (higher)       | Yes  |
-|Chrome| Yes| Yes |
+|Chrome| Yes?| Yes |
 |Firefox| ?| Yes |
 |Edge| ?| Yes  |
 |InternetExplorer|?|Yes|
