@@ -1,16 +1,17 @@
 ### Advantages for Jest
 
-| __Jest__    | __WDIO__ | 
-|-------------|------------|
-| Slow mode for Headless             | Not available Slow mode for Headless|
-| Faster                 | Fast |
-| More community / More results of searches       | Less community / Less results of searches  |
-| On trend / More popularity            | Less popularity |
-| Focus on chromium    | -- |
-| No necessary Headless for Drag and Drop    | Not available for drag and drop |
-| Easy form to implement keyboard press    | Use ascii code for keyboard press  |
-| -- |Issues with Cucumber Js|
-| -- |Issues with Debugging|
+|| __Jest__    | __WDIO__ | 
+|---|-------------|------------|
+|Slow Motion| Yes             | ?|
+|Headless| Yes             | ?|
+|Performance| Faster                 | Fast |
+|Support/Community| Yes (higher)       | Yes  |
+|Chrome| Yes(Puppeteer )| Yes (Selenium) |
+|Firefox| ?| Yes (Selenium) |
+|Edge| ?| Yes (Selenium) |
+|Drag/Drop Issue|No (Chrome) | yes |
+|| -- |Issues with Cucumber Js|
+|| -- |Issues with Debugging|
 
 
 ### Advantages for WDIO
