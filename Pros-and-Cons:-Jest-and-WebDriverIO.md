@@ -1,4 +1,4 @@
-### Advantages for Jest
+### Quick Comparative
 
 || __Jest(Puppeteer)__     | __WDIO(Selenium)__ | 
 |---|-------------|------------|
@@ -9,26 +9,13 @@
 |Chrome| Yes| Yes |
 |Firefox| ?| Yes |
 |Edge| ?| Yes  |
+|InternetExplorer|?|Yes|
 |Drag/Drop Issue|No (Chrome) | yes |
 |Cucumber| ? |Yes*|
 |Debugging| ? |Yes*|
 |CI| Yes | Yes|
 |Reporting|Yes|Yes|
 ### Advantages for WDIO
-
-| __Jest__    | __WDIO__ | 
-|-------------|------------|
-| Time for learning the tool | Team already knows it |
-| -- | Based on Selenium|
-
-### Browser for executing
-
-| ____ | __Jest__    | __WDIO__ | 
-|-------------|------------|----|
-| Chrome | Yes(Puppeteer) | Yes|
-| Firefox | | Yes |
-| Internet Explore | Yes(Puppeteer) | |
-| Edge | | Yes |
 
 
 ### Links
