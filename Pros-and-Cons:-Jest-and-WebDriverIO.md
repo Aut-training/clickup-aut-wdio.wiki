@@ -2,6 +2,7 @@
 
 || __Jest(Puppeteer)__     | __WDIO(Selenium)__ | 
 |---|-------------|------------|
+|Installation|Easy|Easy?|
 |Slow Motion| Yes             | ?|
 |Headless| Yes             | ?|
 |Performance| Faster                 | Fast |
@@ -18,9 +19,14 @@
 
 ### Issues identified when comparing the different tools
 * Drag/Drop
-  * a
+  * When writing a test cases that moves a card from a state to another state it was identified that WDIO doesn't work.
 * Cucumber
+  * When writing the test scenarios, specifically the hooks the following issues were identified
+    * Issue 1
+  * This was not tested with the Jest yet.  
 * Debugging
+  * With WDIO it was identified the following issues:
+    * Issue 1
 
 ### Links
 https://gziolo.pl/2017/06/17/picking-jest-over-mocha/
