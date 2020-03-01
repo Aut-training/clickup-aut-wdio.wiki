@@ -15,8 +15,11 @@
 |Debugging| ? |Yes*|
 |CI| Yes | Yes|
 |Reporting|Yes|Yes|
-### Advantages for WDIO
 
+### Issues identified when comparing the different tools
+* Drag Drop
+* Cucumber
+* Debugging
 
 ### Links
 https://gziolo.pl/2017/06/17/picking-jest-over-mocha/
