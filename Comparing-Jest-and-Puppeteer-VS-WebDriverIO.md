@@ -1,6 +1,6 @@
 ### Quick Comparative
 
-|| __Jest(Puppeteer)__     | __WDIO(Selenium)__ | 
+|| __Jest(Puppeteer)__     | __WDIO(Selenium)__ | __TestCafe__
 |---|-------------|------------|
 |Installation|Easy|Easy|
 |Slow Motion| Yes             | ?|
@@ -17,6 +17,7 @@
 |Snapshot|Yes|Yes*|
 |CI| Yes | Yes|
 |Reporting|Yes|Yes|
+|Logger(Built-in)|?|Yes|
 
 ### Issues identified when comparing the different tools
 * Browser
