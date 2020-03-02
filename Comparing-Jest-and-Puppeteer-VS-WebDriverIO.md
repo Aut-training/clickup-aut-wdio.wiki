@@ -2,11 +2,11 @@
 
 || __Jest(Puppeteer)__     | __WDIO(Selenium)__ | 
 |---|-------------|------------|
-|Installation|Easy|Easy?|
+|Installation|Easy|Easy|
 |Slow Motion| Yes             | ?|
-|Headless| Yes             | ?|
+|Headless| Yes             | Yes|
 |Performance| Faster                 | Fast |
-|Support/Community| Yes (higher)       | Yes  |
+|Support/Community| Yes*       | Yes  |
 |Chrome| Yes| Yes |
 |Firefox| Yes(Prototype 63.0.4)| Yes |
 |Internet Explorer| Yes*| Yes  |
@@ -14,22 +14,31 @@
 |Drag/Drop Issue|No (Chrome) | yes |
 |Cucumber| ? |Yes*|
 |Debugging| ? |Yes*|
-|Snapshot|Yes|?|
+|Snapshot|Yes|Yes*|
 |CI| Yes | Yes|
 |Reporting|Yes|Yes|
 
 ### Issues identified when comparing the different tools
 * Browser
+  * Firefox - Just works for an specific version
+  * Internet Explorer - Needs to review with another application, different than Clickup app.
 
 * Drag/Drop
   * When writing a test cases that moves a card from a state to another state it was identified that WDIO doesn't work.
+
 * Cucumber
   * When writing the test scenarios, specifically the hooks the following issues were identified
-    * Issue 1
+    * Timeout message it is not clear, only for cucumber but no information from wdio.
+    * AfterTest hook only works with Mocha and Jasmine.
+
   * This was not tested with the Jest yet.  
 * Debugging
   * With WDIO it was identified the following issues:
-    * Issue 1
+    * Visual Studio - break point step definition, press F5, when selecting the file it is needed to select the corresponding feature.file - has workaround
+    * CLI - debug mode, available only for Mocha and Jasmine.
+* Snapshot
+  * This method blocked when executing with Allure reporting because the AfterTest hook doesn't work. This is specify as enhancement for cucumber.
+    
 
 ### Links
 https://gziolo.pl/2017/06/17/picking-jest-over-mocha/
