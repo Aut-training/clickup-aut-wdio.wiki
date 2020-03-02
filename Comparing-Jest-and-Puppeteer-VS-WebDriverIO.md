@@ -9,8 +9,8 @@
 |Support/Community| Yes (higher)       | Yes  |
 |Chrome| Yes| Yes |
 |Firefox| Yes(Prototype 63.0.4)| Yes |
+|Internet Explorer| Yes*| Yes  |
 |Edge| ?| Yes  |
-|InternetExplorer|?|Yes|
 |Drag/Drop Issue|No (Chrome) | yes |
 |Cucumber| ? |Yes*|
 |Debugging| ? |Yes*|
@@ -19,6 +19,8 @@
 |Reporting|Yes|Yes|
 
 ### Issues identified when comparing the different tools
+* Browser
+
 * Drag/Drop
   * When writing a test cases that moves a card from a state to another state it was identified that WDIO doesn't work.
 * Cucumber
