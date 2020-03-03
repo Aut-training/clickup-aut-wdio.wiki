@@ -10,7 +10,7 @@
 |Chrome| Yes| Yes ||
 |Firefox| Yes(Prototype 63.0.4)| Yes ||
 |Internet Explorer| Yes*| Yes  ||
-|Edge| ?| Yes  ||
+|Edge| Yes| Yes  ||
 |Drag/Drop Issue|No (Chrome) | yes ||
 |Cucumber| ? |Yes*||
 |Debugging| ? |Yes*||
