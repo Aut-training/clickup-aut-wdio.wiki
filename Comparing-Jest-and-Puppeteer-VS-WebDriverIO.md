@@ -1,23 +1,23 @@
 ### Quick Comparative
 
-|| __Jest(Puppeteer)__     | __WDIO(Selenium)__ | __TestCafe__
-|---|-------------|------------|----------|
-|Installation|Easy|Easy||
-|Slow Motion| Yes             | ?||
-|Headless| Yes             | Yes||
-|Performance| Faster                 | Fast ||
-|Support/Community| Yes*       | Yes  ||
-|Chrome| Yes| Yes ||
-|Firefox| Yes(Prototype 63.0.4)| Yes ||
-|Internet Explorer| Yes*| Yes  ||
-|Edge| Yes| Yes  ||
-|Drag/Drop Issue|No (Chrome) | yes ||
-|Cucumber| Yes |Yes*||
-|Debugging| ? |Yes*||
-|Snapshot|Yes|Yes*||
-|CI| Yes | Yes||
-|Reporting|Yes|Yes||
-|Logger(Built-in)|?|Yes||
+|                 |___Jest(Puppeteer)___|___WDIO(Selenium)___ |______TestCafe______ |
+|-----------------|---------------------|---------------------|---------------------|
+|Installation     |Easy                 |Easy                 |Easy                 |
+|Slow Motion      |Yes                  | ?                   |                     |
+|Headless         |Yes                  | Yes                 | Yes                 |
+|Performance      |Faster               | Fast                |                     |
+|Support/Community|Yes*                 | Yes                 | Yes                 |
+|Chrome           |Yes                  | Yes                 | Yes                 |
+|Firefox          |Yes(Prototype 63.0.4)| Yes                 | Yes                 |
+|Internet Explorer|Yes*                 | Yes                 | Yes                 |
+|Edge             |Yes                  | Yes                 | Yes                 |
+|Drag/Drop Issue  |No (Chrome)          | yes                 |                     |
+|Cucumber         | Yes                 | Yes*                |                     |
+|Debugging        | ?                   | Yes*                |                     |
+|Snapshot         |Yes                  | Yes*                |                     |
+|CI               |Yes                  | Yes                 |                     |
+|Reporting        |Yes                  | Yes                 |                     |
+|Logger(Built-in) |?                    | Yes                 |                     |
 
 ### Issues identified when comparing the different tools
 * Browser
