@@ -12,7 +12,7 @@
 |Internet Explorer| Yes*| Yes  ||
 |Edge| Yes| Yes  ||
 |Drag/Drop Issue|No (Chrome) | yes ||
-|Cucumber| ? |Yes*||
+|Cucumber| Yes |Yes*||
 |Debugging| ? |Yes*||
 |Snapshot|Yes|Yes*||
 |CI| Yes | Yes||
