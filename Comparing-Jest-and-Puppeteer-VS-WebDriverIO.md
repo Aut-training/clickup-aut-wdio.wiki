@@ -12,8 +12,8 @@
 | Internet Explorer  | Yes*                 | Yes                 | Yes                                  |
 | Edge               | Yes                  | Yes                 | Yes                                  |
 | Drag/Drop Issue    | No (Chrome)          | yes                 | Yes                                  |
-| Cucumber           |  Yes                 | Yes*                |                                      |
-| Debugging          | ?                    | Yes*                |                                      |
+| Cucumber           |  Yes                 | Yes*                | Yes                                  |
+| Debugging          | ?                    | Yes*                | Yes                                  |
 | Snapshot           | Yes                  | Yes*                | Yes                                  |
 | CI                 | Yes                  | Yes                 | Yes                                  |
 | Reporting          | Yes                  | Yes                 | Yes (not official support for allure)|
