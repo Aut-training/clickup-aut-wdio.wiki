@@ -15,7 +15,7 @@
 | Cucumber           |  Yes                 | Yes*                |                                      |
 | Debugging          | ?                    | Yes*                |                                      |
 | Snapshot           | Yes                  | Yes*                | Yes                                  |
-| CI                 | Yes                  | Yes                 |                                      |
+| CI                 | Yes                  | Yes                 | Yes                                  |
 | Reporting          | Yes                  | Yes                 | Yes (not official support for allure)|
 | Logger(Built-in)   | ?                    | Yes                 | Yes                                  |
 
