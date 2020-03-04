@@ -11,7 +11,7 @@
 | Firefox            | Yes(Prototype 63.0.4)| Yes                 | Yes                                  |
 | Internet Explorer  | Yes*                 | Yes                 | Yes                                  |
 | Edge               | Yes                  | Yes                 | Yes                                  |
-| Drag/Drop Issue    | No (Chrome)          | yes                 |                                      |
+| Drag/Drop Issue    | No (Chrome)          | yes                 | Yes                                  |
 | Cucumber           |  Yes                 | Yes*                |                                      |
 | Debugging          | ?                    | Yes*                |                                      |
 | Snapshot           | Yes                  | Yes*                | Yes                                  |
